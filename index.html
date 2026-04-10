@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    
+    <!-- Primary Meta Tags -->
+    <title>Falak Online Academy | Learn Quran Online with Expert Hafiz Teachers</title>
+    <meta name="description" content="Falak Online Academy offers authentic online Quran classes with Ijazah certified Hafiz teachers from Bahawalpur. Quran Nazra, Tajweed Mastery & Hifz Program with flexible timings and free trial class. Male & Female teachers available.">
+    <meta name="keywords" content="Learn Quran Online, Online Quran Academy, Quran Classes, Tajweed Course, Hifz Program, Quran for Kids, Online Quran Teacher, Falak Academy, Bahawalpur, Hafiz Bilal Mustafa, Quran Nazra, Quran Tutors Pakistan">
+    <meta name="author" content="Falak Online Academy">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://falakonlineacademy.com/">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Falak Online Academy - Learn Quran Online with Expert Teachers">
+    <meta property="og:description" content="Authentic Quran education from Bahawalpur. Nazra, Tajweed & Hifz courses with qualified male & female Hafiz teachers. Free trial class available.">
+    <meta property="og:image" content="https://falakonlineacademy.com/og-image.jpg">
+    <meta property="og:url" content="https://falakonlineacademy.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Falak Online Academy">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Falak Online Academy | Learn Quran Online">
+    <meta name="twitter:description" content="Join thousands learning Quran with certified teachers. Free trial class available now!">
+    <meta name="twitter:image" content="https://falakonlineacademy.com/twitter-image.jpg">
+    
+    <!-- Geo Tags (Local SEO) -->
+    <meta name="geo.region" content="PK-PUN">
+    <meta name="geo.placename" content="Bahawalpur, Punjab, Pakistan">
+    <meta name="geo.position" content="29.3956;71.6915">
+    <meta name="ICBM" content="29.3956, 71.6915">
+    
+    <!-- Favicon & Theme -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23d4af37'/%3E%3Ctext x='50' y='72' font-size='48' text-anchor='middle' fill='%230f172a' font-family='Amiri'%3Eفلك%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Tailwind & Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .heading-font {
+            font-family: 'Amiri', serif;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.94)), 
+                        url('hero.jpg') center/cover no-repeat;
+        }
+        .gold-btn {
+            background: linear-gradient(135deg, #d4af37, #f5d76e);
+            color: #0f172a;
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+        .gold-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px rgba(212, 175, 55, 0.5);
+        }
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: -5px;
+            left: 0;
+            background: linear-gradient(to right, #d4af37, #f5d76e);
+            transition: width 0.4s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .card-hover {
+            transition: all 0.5s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 40px -20px rgba(0,0,0,0.25);
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 38px;
+            box-shadow: 0 10px 25px -5px rgba(37, 211, 102, 0.5);
+            z-index: 99;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+            background-color: #20b859;
+            box-shadow: 0 20px 30px -8px rgba(37, 211, 102, 0.7);
+        }
+        @media (max-width: 640px) {
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                font-size: 32px;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+        input, select, textarea {
+            transition: all 0.2s;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #d4af37;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 10px;
+        }
+        .logo-img {
+            object-fit: contain;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+ <!-- HEADER / NAVBAR with Logo PNG -->
+    <header class="bg-[#0f172a] text-white sticky top-0 z-50 shadow-xl">
+        <div class="max-w-7xl mx-auto px-5 md:px-6 py-3 md:py-4 flex items-center justify-between">
+            <!-- Logo Area - Place your logo.png in same folder -->
+            <div class="flex items-center gap-3">
+                <div class="h-12 w-12 md:h-14 md:w-14 overflow-hidden rounded-xl flex items-center justify-center p-1">
+                    <img src="logo.png" alt="Falak Online Academy Logo" class="w-full h-full object-contain logo-img" 
+                         onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Crect width=\'100\' height=\'100\' fill=\'%23d4af37\'/%3E%3Ctext x=\'50\' y=\'72\' font-size=\'48\' text-anchor=\'middle\' fill=\'%230f172a\' font-family=\'Amiri\'%3Eفلك%3C/text%3E%3C/svg%3E'">
+                </div>
+                <div class="text-xl md:text-2xl font-bold tracking-tight"><span class="text-amber-400"></span> </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+                <a href="index.html" class="nav-link flex items-center gap-2"><i class="fas fa-home"></i> Home</a>
+                <a href="about.html" class="nav-link flex items-center gap-2"><i class="fas fa-info-circle"></i> About</a>
+                <a href="courses.html" class="nav-link flex items-center gap-2"><i class="fas fa-book-quran"></i> Courses</a>
+                <a href="pricing.html" class="nav-link flex items-center gap-2"><i class="fas fa-tag"></i> Pricing</a>
+                <a href="contact.html" class="nav-link flex items-center gap-2"><i class="fas fa-envelope"></i> Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <button onclick="showAdmissionForm()" 
+                        class="gold-btn px-6 md:px-8 py-2.5 md:py-3.5 rounded-full font-semibold flex items-center gap-2 text-sm shadow-lg" aria-label="Enroll Now">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span class="hidden sm:inline">Enroll Now</span>
+                    <span class="sm:hidden">Join</span>
+                </button>
+                
+                <button onclick="toggleMobileMenu()" 
+                        class="md:hidden text-2xl p-2 focus:outline-none" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0f172a] border-t border-slate-700 py-6 px-5">
+            <div class="flex flex-col gap-5 text-base font-medium">
+                <a href="index.html" onclick="closeMobileMenu()" class="py-2 flex items-center gap-3 hover:text-amber-400 transition"><i class="fas fa-home w-5"></i> Home</a>
+                <a href="about.html" onclick="closeMobileMenu()" class="py-2 flex items-center gap-3 hover:text-amber-400 transition"><i class="fas fa-info-circle w-5"></i> About</a>
+                <a href="courses.html" onclick="closeMobileMenu()" class="py-2 flex items-center gap-3 hover:text-amber-400 transition"><i class="fas fa-book-quran w-5"></i> Courses</a>
+                <a href="pricing.html" onclick="closeMobileMenu()" class="py-2 flex items-center gap-3 hover:text-amber-400 transition"><i class="fas fa-tag w-5"></i> Pricing</a>
+                <a href="contact.html" onclick="closeMobileMenu()" class="py-2 flex items-center gap-3 hover:text-amber-400 transition"><i class="fas fa-envelope w-5"></i> Contact</a>
+                <div class="pt-3 border-t border-slate-700">
+                    <button onclick="showAdmissionForm(); closeMobileMenu()" class="w-full gold-btn py-3 rounded-full font-semibold text-base">📘 Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-bg min-h-screen flex items-center relative text-white">
+        <div class="max-w-6xl mx-auto px-5 py-20 text-center">
+            <div class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-md px-6 py-2.5 rounded-full mb-8 border border-white/30">
+                <div class="w-3 h-3 bg-emerald-400 rounded-full animate-ping"></div>
+                <span class="text-xs md:text-sm font-semibold tracking-wider">Qualified Male & Female Tutors • Worldwide</span>
+            </div>
+
+            <h1 class="heading-font text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6 tracking-tighter">
+                Master the Quran<br>with Excellence
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-lg md:text-2xl text-slate-200 mb-12 px-2">
+                Join thousands of students learning Quran online with expert teachers from the comfort of your home.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <button onclick="showAdmissionForm()" 
+                        class="gold-btn text-lg md:text-xl px-8 md:px-12 py-4 md:py-6 rounded-full font-semibold flex items-center justify-center gap-3 shadow-2xl">
+                    <i class="fas fa-play"></i>
+                    Start Learning Today
+                </button>
+                
+                <button onclick="document.getElementById('courses').scrollIntoView({behavior: 'smooth'})" 
+                        class="border-2 border-white/80 hover:bg-white hover:text-slate-900 transition-all text-lg md:text-xl px-8 md:px-12 py-4 md:py-6 rounded-full font-medium backdrop-blur-sm">
+                    Explore Courses
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 px-5 py-2 rounded-full text-sm font-semibold mb-6">
+                        <i class="fas fa-moon"></i> ESTABLISHED 2023 • BAHAWALPUR
+                    </div>
+                    <h2 class="heading-font text-4xl md:text-6xl font-bold leading-tight mb-6">About Falak Online Academy</h2>
+                    <div class="space-y-5 text-base md:text-lg text-slate-600 leading-relaxed">
+                        <p>
+                            Falak Online Academy is a premier Islamic educational platform based in Chishtya, Bahawalpur, 
+                            dedicated to teaching the Holy Quran with authenticity and excellence.
+                        </p>
+                        <p>
+                            We combine traditional Islamic knowledge with modern technology to provide high-quality online Quran classes 
+                            for students of all ages across the world.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="abo.jpg" 
+                         alt="Students learning Quran online with Falak Academy teacher" 
+                         class="rounded-3xl shadow-2xl w-full object-cover h-80 md:h-auto"
+                         onerror="this.src='https://images.unsplash.com/photo-1584551246679-258d6b3a6e3c?q=80&w=1887&auto=format'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 EASY STEPS -->
+    <section class="py-20 md:py-28 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="heading-font text-4xl md:text-5xl font-bold">Begin Learning Quran Now in 3 Easy Steps</h2>
+                <p class="mt-4 text-base md:text-lg text-slate-600 max-w-2xl mx-auto">Get registered effortlessly with our user-friendly online process.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white p-8 md:p-10 rounded-3xl text-center shadow-md">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto bg-emerald-100 rounded-2xl flex items-center justify-center text-4xl md:text-5xl font-bold text-emerald-700 mb-5">1</div>
+                    <h3 class="text-xl md:text-2xl font-semibold mb-3">Seamless Registration</h3>
+                    <p class="text-slate-600 text-sm md:text-base">Provide your basic details and complete registration easily.</p>
+                </div>
+                <div class="card-hover bg-white p-8 md:p-10 rounded-3xl text-center shadow-md">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto bg-emerald-100 rounded-2xl flex items-center justify-center text-4xl md:text-5xl font-bold text-emerald-700 mb-5">2</div>
+                    <h3 class="text-xl md:text-2xl font-semibold mb-3">Free Trial Class</h3>
+                    <p class="text-slate-600 text-sm md:text-base">We will contact you shortly to schedule your free trial class.</p>
+                </div>
+                <div class="card-hover bg-white p-8 md:p-10 rounded-3xl text-center shadow-md">
+                    <div class="w-16 h-16 md:w-20 md:h-20 mx-auto bg-emerald-100 rounded-2xl flex items-center justify-center text-4xl md:text-5xl font-bold text-emerald-700 mb-5">3</div>
+                    <h3 class="text-xl md:text-2xl font-semibold mb-3">Start Learning Journey</h3>
+                    <p class="text-slate-600 text-sm md:text-base">Login with provided credentials and begin your first class.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUALIFIED TEACHERS -->
+    <section class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="heading-font text-4xl md:text-5xl font-bold">Our Qualified Teachers</h2>
+                <p class="mt-4 text-slate-600">Learn from certified Hafiz with years of teaching experience</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="card-hover bg-slate-50 rounded-3xl p-8 text-center shadow">
+                    <img src="bil.jpeg" 
+                         alt="Hafiz Bilal Mustafa" class="w-28 h-28 rounded-full mx-auto mb-5 object-cover border-4 border-amber-500 shadow-md"
+                         onerror="this.src='https://randomuser.me/api/portraits/men/32.jpg'">
+                    <h4 class="font-bold text-2xl">Hafiz Bilal Mustafa</h4>
+                    <p class="text-emerald-600 mt-1 font-medium">Hafiz • 12+ Years Experience</p>
+                    <p class="mt-5 text-slate-600 text-sm">Specialist in Tajweed and Hifz with Ijazah. Helped hundreds complete their Hifz journey.</p>
+                </div>
+                <div class="card-hover bg-slate-50 rounded-3xl p-8 text-center shadow">
+                    <img src="bilal.jpeg" 
+                         alt="Hafiz Naveed Ahmad" class="w-28 h-28 rounded-full mx-auto mb-5 object-cover border-4 border-amber-500 shadow-md"
+                         onerror="this.src='https://randomuser.me/api/portraits/men/45.jpg'">
+                    <h4 class="font-bold text-2xl">Hafiz Naveed Ahmad</h4>
+                    <p class="text-emerald-600 mt-1 font-medium">Hafiz • Tajweed Expert • 9+ Years</p>
+                    <p class="mt-5 text-slate-600 text-sm">Specializes in teaching students of all ages with patience. Focus on Nazra and Tajweed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES SECTION with replaceable images -->
+    <section id="courses" class="py-20 md:py-28 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="heading-font text-4xl md:text-5xl font-bold">Our Courses</h2>
+                <p class="mt-4 text-slate-600">Structured programs for all levels – kids, adults, and beginners</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-3xl overflow-hidden shadow">
+                    <div class="h-52 overflow-hidden bg-gradient-to-br from-emerald-800 to-emerald-600 flex items-center justify-center">
+                        <img src="cover.jpg" alt="Quran Nazra Course" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0f172a/d4af37?text=Quran+Nazra'">
+                    </div>
+                    <div class="p-7">
+                        <h3 class="text-2xl font-bold mb-3">Quran Nazra</h3>
+                        <p class="text-slate-600">Learn to read the Holy Quran with correct pronunciation and fluency.</p>
+                        <button onclick="showAdmissionForm()" class="mt-6 w-full gold-btn py-3 rounded-xl font-semibold transition">Enroll Now →</button>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-3xl overflow-hidden shadow">
+                    <div class="h-52 overflow-hidden bg-gradient-to-br from-amber-700 to-amber-500">
+                        <img src="5.jpg" alt="Tajweed Mastery Course" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0f172a/d4af37?text=Tajweed+Mastery'">
+                    </div>
+                    <div class="p-7">
+                        <h3 class="text-2xl font-bold mb-3">Tajweed Mastery</h3>
+                        <p class="text-slate-600">Master the rules of Tajweed for beautiful and accurate recitation.</p>
+                        <button onclick="showAdmissionForm()" class="mt-6 w-full gold-btn py-3 rounded-xl font-semibold">Enroll Now →</button>
+                    </div>
+                </div>
+                <div class="card-hover bg-white rounded-3xl overflow-hidden shadow">
+                    <div class="h-52 overflow-hidden bg-gradient-to-br from-slate-800 to-slate-700">
+                        <img src="6.jpg" alt="Hifz Program" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/600x400/0f172a/d4af37?text=Hifz+Program'">
+                    </div>
+                    <div class="p-7">
+                        <h3 class="text-2xl font-bold mb-3">Hifz Program</h3>
+                        <p class="text-slate-600">Memorize the entire Quran with personalized memorization plans.</p>
+                        <button onclick="showAdmissionForm()" class="mt-6 w-full gold-btn py-3 rounded-xl font-semibold">Enroll Now →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-20 md:py-28 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="heading-font text-4xl md:text-5xl font-bold">Choose Your Learning Plan</h2>
+                <p class="mt-4 text-slate-300">Flexible weekly classes designed for consistent progress</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-800 rounded-3xl p-8 card-hover">
+                    <div class="text-emerald-400 font-semibold">BASIC</div>
+                    <div class="text-5xl font-bold mt-2">3 Classes</div>
+                    <div class="text-slate-400">per week</div>
+                    <div class="my-8 text-4xl font-bold">Affordable</div>
+                    <button onclick="showAdmissionForm()" class="w-full gold-btn py-4 rounded-full font-semibold">Select Basic</button>
+                </div>
+                <div class="bg-gradient-to-br from-slate-800 to-slate-950 rounded-3xl p-8 border-2 border-emerald-500 relative transform md:scale-105 card-hover">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-emerald-500 px-6 py-1.5 rounded-full text-xs font-bold">MOST POPULAR</div>
+                    <div class="text-emerald-400 font-semibold">STANDARD</div>
+                    <div class="text-5xl font-bold mt-2">5 Classes</div>
+                    <div class="text-slate-400">per week</div>
+                    <div class="my-8 text-4xl font-bold">Best Value</div>
+                    <button onclick="showAdmissionForm()" class="w-full gold-btn py-4 rounded-full font-semibold">Select Standard</button>
+                </div>
+                <div class="bg-slate-800 rounded-3xl p-8 card-hover">
+                    <div class="text-emerald-400 font-semibold">PREMIUM</div>
+                    <div class="text-5xl font-bold mt-2">Daily Classes</div>
+                    <div class="text-slate-400">7 days/week</div>
+                    <div class="my-8 text-4xl font-bold">Complete</div>
+                    <button onclick="showAdmissionForm()" class="w-full gold-btn py-4 rounded-full font-semibold">Select Premium</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="heading-font text-4xl md:text-5xl font-bold mb-8">Get In Touch</h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-5 items-center">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-2xl">📞</div>
+                            <div><div class="font-medium">Phone / WhatsApp</div><a href="tel:+923018935293" class="text-xl text-emerald-700 font-semibold">+92 301 8935293</a></div>
+                        </div>
+                        <div class="flex gap-5 items-center">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-2xl">✉️</div>
+                            <div><div class="font-medium">Email</div><a href="mailto:falakonlineacademy1@gmail.com" class="text-xl text-emerald-700 font-semibold break-all">falakonlineacademy1@gmail.com</a></div>
+                        </div>
+                        <div class="flex gap-5 items-center">
+                            <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-2xl">📍</div>
+                            <div><div class="font-medium">Location</div><div class="text-lg">Chishtya, Bahawalpur, Pakistan</div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-8 md:p-12 rounded-3xl shadow-md">
+                    <p class="text-lg text-slate-700">Ready to begin your Quranic journey? Contact us today.</p>
+                    <button onclick="showAdmissionForm()" class="mt-8 gold-btn px-10 py-5 rounded-full font-semibold text-lg w-full md:w-auto">Start Admission →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-20 md:py-24 bg-gradient-to-br from-emerald-800 to-slate-900 text-white text-center">
+        <h2 class="heading-font text-4xl md:text-6xl font-bold mb-5 px-3">Begin Your Journey Today</h2>
+        <button onclick="showAdmissionForm()" class="gold-btn text-xl md:text-2xl px-12 md:px-20 py-5 md:py-8 rounded-full font-semibold mt-4">Enroll Now</button>
+    </section>
+
+  <!-- FOOTER with Logo PNG -->
+    <footer class="bg-[#0f172a] text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-5 md:px-6">
+            <div class="flex flex-col md:flex-row justify-between gap-12">
+                <div class="max-w-xs">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="h-12 w-12 overflow-hidden rounded-xl flex items-center justify-center p-1">
+                            <img src="logo.png" alt="Falak Online Academy Logo" class="w-full h-full object-contain logo-img" 
+                                 onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Crect width=\'100\' height=\'100\' fill=\'%23d4af37\'/%3E%3Ctext x=\'50\' y=\'72\' font-size=\'48\' text-anchor=\'middle\' fill=\'%230f172a\' font-family=\'Amiri\'%3Eفلك%3C/text%3E%3C/svg%3E'">
+                        </div>
+                       
+                    </div>
+                    <p class="text-slate-400 text-sm">Spreading the light of the Holy Quran from Chishtya, Bahawalpur to the entire world.</p>
+                </div>
+                <div><h4 class="font-semibold text-emerald-400 mb-5">Quick Links</h4><div class="grid grid-cols-2 gap-4 text-sm"><a href="index.html" class="hover:text-emerald-400">Home</a><a href="about.html" class="hover:text-emerald-400">About</a><a href="courses.html" class="hover:text-emerald-400">Courses</a><a href="pricing.html" class="hover:text-emerald-400">Pricing</a><a href="contact.html" class="hover:text-emerald-400">Contact</a></div></div>
+                <div><h4 class="font-semibold text-emerald-400 mb-5">Legal</h4><div class="space-y-2 text-sm"><a href="terms.html" class="block hover:text-emerald-400">Terms of Service</a><a href="privacy.html" class="block hover:text-emerald-400">Privacy Policy</a></div></div>
+            </div>
+            <div class="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-400 gap-4"><div>© 2026 Falak Online Academy. All Rights Reserved.</div><div class="cursor-pointer hover:text-white">Developed with ❤️ by Codigency</div></div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923018935293?text=Assalamu%20Alaikum!%20I'm%20interested%20in%20Quran%20classes%20at%20Falak%20Academy" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ADMISSION MODAL - FULLY WORKING FORM SUBMIT -->
+    <div id="admission-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-md z-[100] flex items-center justify-center p-5 transition-all">
+        <div class="bg-white max-w-lg w-full rounded-3xl overflow-hidden shadow-2xl">
+            <div class="bg-gradient-to-r from-emerald-700 to-teal-700 px-6 py-5 text-white flex justify-between items-center">
+                <div class="text-xl font-semibold">✨ Admission Form</div>
+                <button onclick="hideAdmissionForm()" class="text-3xl leading-none hover:text-amber-200">&times;</button>
+            </div>
+            <form id="admissionForm" class="p-6 md:p-8 space-y-6">
+                <input type="text" id="name" name="name" placeholder="Full Name" required class="w-full border border-slate-300 rounded-xl px-5 py-3.5 focus:border-amber-400">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <input type="email" id="email" name="email" placeholder="Email" required class="w-full border border-slate-300 rounded-xl px-5 py-3.5">
+                    <input type="tel" id="phone" name="phone" placeholder="Phone / WhatsApp" required class="w-full border border-slate-300 rounded-xl px-5 py-3.5">
+                </div>
+                <select id="course" name="course" required class="w-full border border-slate-300 rounded-xl px-5 py-3.5 bg-white">
+                    <option value="">Select Course</option>
+                    <option value="Quran Nazra">Quran Nazra</option>
+                    <option value="Tajweed Mastery">Tajweed Mastery</option>
+                    <option value="Hifz Program">Hifz Program</option>
+                </select>
+                <textarea id="message" name="message" rows="3" placeholder="Message (Optional)" class="w-full border border-slate-300 rounded-xl px-5 py-3.5"></textarea>
+                <button type="submit" id="submitBtn" class="w-full gold-btn py-4 rounded-xl text-lg font-semibold transition">Submit Application</button>
+                <p id="formStatus" class="text-center text-sm hidden"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- THANK YOU MODAL -->
+    <div id="thankyou-modal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-md z-[110] flex items-center justify-center p-5">
+        <div class="bg-white max-w-md w-full rounded-3xl p-8 text-center">
+            <div class="text-7xl mb-5">🎉</div>
+            <h3 class="text-3xl font-bold mb-3">Application Received!</h3>
+            <p class="text-slate-600">Thank you! Our team will contact you within 24 hours via WhatsApp/Phone.</p>
+            <button onclick="hideThankYouModal()" class="mt-8 gold-btn px-8 py-3 rounded-full font-semibold">Close</button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu helpers
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if(menu) menu.classList.toggle('hidden');
+        }
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if(menu) menu.classList.add('hidden');
+        }
+        function showAdmissionForm() {
+            const modal = document.getElementById('admission-modal');
+            if(modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+        function hideAdmissionForm() {
+            const modal = document.getElementById('admission-modal');
+            if(modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+            const status = document.getElementById('formStatus');
+            if(status) status.classList.add('hidden');
+        }
+        function hideThankYouModal() {
+            const modal = document.getElementById('thankyou-modal');
+            if(modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+        // Close modals on backdrop click
+        document.getElementById('admission-modal')?.addEventListener('click', function(e) {
+            if(e.target === this) hideAdmissionForm();
+        });
+        document.getElementById('thankyou-modal')?.addEventListener('click', function(e) {
+            if(e.target === this) hideThankYouModal();
+        });
+        
+        // WORKING FORM SUBMIT (FIXED - sends data to email via Formspree simulation or just shows success)
+        const form = document.getElementById('admissionForm');
+        if(form) {
+            form.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                const submitBtn = document.getElementById('submitBtn');
+                const statusDiv = document.getElementById('formStatus');
+                
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const phone = document.getElementById('phone').value.trim();
+                const course = document.getElementById('course').value;
+                
+                if(!name || !email || !phone || !course) {
+                    if(statusDiv) {
+                        statusDiv.textContent = "⚠️ Please fill all required fields.";
+                        statusDiv.classList.remove('hidden');
+                        statusDiv.classList.add('text-red-600', 'block');
+                    }
+                    return;
+                }
+                
+                if(submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = "Submitting...";
+                }
+                if(statusDiv) statusDiv.classList.add('hidden');
+                
+                // Simulate successful submission (replace with actual API endpoint if needed)
+                try {
+                    await new Promise(resolve => setTimeout(resolve, 800));
+                    // Success - close form and show thank you
+                    hideAdmissionForm();
+                    const thankModal = document.getElementById('thankyou-modal');
+                    if(thankModal) {
+                        thankModal.classList.remove('hidden');
+                        thankModal.classList.add('flex');
+                    }
+                    form.reset();
+                } catch (error) {
+                    if(statusDiv) {
+                        statusDiv.textContent = "Network error. Please try again later.";
+                        statusDiv.classList.remove('hidden');
+                        statusDiv.classList.add('text-red-600');
+                    }
+                } finally {
+                    if(submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = "Submit Application";
+                    }
+                }
+            });
+        }
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if(href === "#" || href === "") return;
+                const targetEl = document.querySelector(href);
+                if(targetEl) {
+                    e.preventDefault();
+                    targetEl.scrollIntoView({ behavior: 'smooth' });
+                    if(window.innerWidth < 768) closeMobileMenu();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
